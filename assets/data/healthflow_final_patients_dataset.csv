@@ -1,0 +1,201 @@
+Patient_ID,Full_Name,Age,Gender,Blood_Type,Medical_Condition,Blood_Sugar,BMI,Heart_Rate,BP_Sys,BP_Dia,SpO2_Level,Temperature_C,Cholesterol
+PX-001,Bobby Jackson,19,Female,AB+,Infections,148,33.6,98,120,86,96,38.1,233
+PX-002,Leslie Terry,15,Female,B-,Flu,85,26.6,105,177,104,97,37.6,250
+PX-003,Danny Smith,50,Female,A+,Cancer,183,23.3,90,139,57,85,37.0,204
+PX-004,Andrew Watts,24,Female,O+,Asthma,89,28.1,102,101,77,87,36.4,236
+PX-005,Adrienne Bell,80,Female,A+,Heart Disease,137,43.1,81,172,119,95,37.7,354
+PX-006,Emily Johnson,90,Male,O+,Alzheimer’s,116,25.6,104,178,97,97,36.9,192
+PX-007,Edward Edwards,35,Female,O+,Flu,78,31.0,120,169,102,97,36.9,294
+PX-008,Christina Martinez,12,Female,O+,Infections,115,35.3,116,142,105,93,37.3,263
+PX-009,Jasmine Aguilar,54,Male,O-,Heart Disease,197,30.5,115,140,108,97,37.5,199
+PX-010,Christopher Berg,65,Male,O+,Cancer,125,0.0,105,173,93,98,37.0,168
+PX-011,Michelle Daniels,69,Female,A+,Alzheimer’s,110,37.6,86,108,50,93,37.7,239
+PX-012,Aaron Martinez,34,Female,O+,Asthma,168,38.0,109,117,54,89,37.7,275
+PX-013,Connor Hansen,68,Male,O+,Diabetes,139,27.1,103,136,114,100,37.2,266
+PX-014,Robert Bauer,55,Male,O+,Heart Disease,189,30.1,56,149,114,96,36.5,211
+PX-015,Brooke Brady,45,Female,A+,Obesity,166,25.8,59,158,119,94,36.0,283
+PX-016,Ms. Natalie Gamble,56,Female,A+,Obesity,100,30.0,68,114,71,97,36.5,219
+PX-017,Haley Perkins,80,Female,A+,Cancer,118,45.8,100,153,71,93,37.9,340
+PX-018,Mrs. Jamie Campbell,72,Female,A+,Alzheimer’s,107,29.6,109,163,76,99,38.1,226
+PX-019,Luke Burgess,51,Female,B-,Obesity,103,43.3,76,112,72,97,36.9,247
+PX-020,Daniel Schmidt,13,Male,A+,Infections,115,34.6,106,90,76,85,37.0,239
+PX-021,Timothy Burns,56,Male,O+,Obesity,126,39.3,100,145,97,100,36.9,234
+PX-022,Christopher Bright,10,Female,O+,Asthma,99,35.4,61,112,74,99,37.0,233
+PX-023,Kathryn Stewart,39,Female,A+,Obesity,196,39.8,64,118,71,96,37.0,226
+PX-024,Dr. Eileen Thompson,45,Male,AB-,Diabetes,119,29.0,63,175,129,97,35.8,243
+PX-025,Paul Henderson,55,Male,A-,Diabetes,143,36.6,88,102,89,96,38.2,199
+PX-026,Peter Fitzgerald,73,Female,AB-,Cancer,125,31.1,106,123,59,94,38.2,302
+PX-027,Cathy Small,33,Female,O-,Flu,147,39.4,72,110,74,96,36.9,212
+PX-028,Mr. Kenneth Moore,64,Male,A+,Alzheimer’s,97,23.2,88,112,75,97,36.5,175
+PX-029,Mary Hunter,14,Male,B+,Infections,145,22.2,88,117,73,99,36.5,417
+PX-030,Joshua Oliver,75,Female,B+,Alzheimer’s,117,34.1,106,142,99,92,37.2,197
+PX-031,Thomas Martinez,60,Female,A+,Alzheimer’s,109,36.0,95,108,89,96,38.2,198
+PX-032,James Patterson,61,Male,O+,Heart Disease,158,31.6,89,111,77,97,36.8,177
+PX-033,William Cooper,16,Female,O-,Infections,88,24.8,78,113,76,99,36.6,219
+PX-034,Erin Ortega,60,Male,O+,Diabetes,92,19.9,138,141,100,99,36.0,273
+PX-035,Nicole Rodriguez,67,Male,AB+,Alzheimer’s,122,27.6,101,142,77,98,38.1,213
+PX-036,David Anderson,39,Male,B+,Infections,103,24.0,104,132,97,95,37.5,177
+PX-037,Denise Torres,45,Female,A+,Flu,138,33.2,88,197,110,92,37.7,304
+PX-038,Cassandra Robinson,73,Female,O+,Cancer,102,32.9,107,139,71,95,37.7,232
+PX-039,Nicole Lucero,34,Female,O+,Infections,90,38.2,98,139,54,86,35.9,269
+PX-040,Pamela Fernandez,27,Female,B-,Flu,111,37.1,88,119,73,97,36.8,360
+PX-041,Christopher Lee,80,Male,O+,Alzheimer’s,180,34.0,110,150,97,98,37.3,308
+PX-042,Thomas Morse,62,Male,O+,Heart Disease,133,40.2,97,120,78,89,36.6,245
+PX-043,Mr. Eric Lane,71,Male,O+,Alzheimer’s,106,22.7,83,172,102,96,36.8,208
+PX-044,Katherine Smith,49,Female,A+,Obesity,171,45.4,108,142,85,93,37.9,264
+PX-045,Paul Williams,32,Male,O+,Flu,159,27.4,102,117,77,87,37.2,321
+PX-046,Lynn Martinez,82,Female,O+,Alzheimer’s,180,42.0,96,110,72,97,37.9,325
+PX-047,Christopher Chapman,71,Female,A+,Alzheimer’s,146,29.7,128,162,95,100,36.8,235
+PX-048,Chris Frye,44,Male,B-,Diabetes,71,28.0,95,119,83,88,37.2,257
+PX-049,Kyle Bennett,21,Female,AB+,Infections,103,39.1,63,118,79,99,36.7,216
+PX-050,Brandon Collins,66,Female,O+,Cancer,105,0.0,58,150,125,99,36.6,234
+PX-051,Michael Liu,55,Female,B+,Obesity,103,19.4,107,136,84,90,36.5,256
+PX-052,Stephanie Kent,22,Male,A+,Flu,101,24.2,94,112,95,91,37.9,302
+PX-053,Jesse Banks,49,Male,A+,Diabetes,88,24.4,103,154,89,100,38.4,231
+PX-054,Peggy Lee,79,Female,O-,Cancer,176,33.7,94,162,107,88,36.4,141
+PX-055,Tamara Hernandez,34,Female,B+,Infections,150,34.7,100,189,104,97,37.6,252
+PX-056,Mr. David Pierce Md,69,Male,AB-,Heart Disease,73,23.0,98,185,118,96,36.5,201
+PX-057,Bethany Moore,87,Male,B+,Alzheimer’s,187,37.7,95,152,72,86,37.3,222
+PX-058,Michael Mills,76,Male,A-,Alzheimer’s,100,46.8,74,114,74,97,36.9,260
+PX-059,Kyle Wiley,22,Male,B-,Flu,146,40.5,91,161,96,94,37.4,182
+PX-060,Jacqueline Jordan,56,Female,AB+,Diabetes,105,41.5,99,171,98,95,36.0,303
+PX-061,Ashley Gutierrez,16,Male,A+,Asthma,84,0.0,139,159,97,100,36.2,265
+PX-062,Kim Scott,71,Female,O+,Alzheimer’s,133,32.9,69,115,71,99,36.9,309
+PX-063,Travis Carter,65,Male,O+,Cancer,44,25.0,87,139,73,100,38.1,186
+PX-064,Larry Rodgers,80,Female,O+,Heart Disease,141,25.4,77,111,74,97,36.6,203
+PX-065,Nancy Glover,70,Female,B+,Heart Disease,114,32.8,102,115,86,96,37.9,211
+PX-066,Jessica King,60,Female,AB-,Heart Disease,99,29.0,105,166,118,92,35.7,183
+PX-067,Christopher Gonzalez,90,Female,AB-,Alzheimer’s,109,32.5,94,152,81,93,36.1,222
+PX-068,John Hartman,64,Male,A+,Cancer,109,42.7,67,114,70,97,36.7,234
+PX-069,Michael Miller,5,Male,O+,Flu,95,19.6,90,152,101,97,38.2,220
+PX-070,Erica Myers,38,Male,A+,Flu,146,28.9,124,173,104,93,37.1,209
+PX-071,Carol Patterson,43,Female,A+,Obesity,100,32.9,76,114,75,98,36.9,258
+PX-072,Jose Lopez,14,Male,O+,Infections,139,28.6,88,139,80,97,38.3,227
+PX-073,Kevin Simmons Jr.,61,Female,A+,Heart Disease,126,43.4,107,113,76,86,37.3,204
+PX-074,Duane Haney,66,Male,O+,Diabetes,129,35.1,117,151,102,93,36.8,261
+PX-075,Jonathan Yates,25,Male,A+,Infections,79,32.0,90,139,65,93,38.0,213
+PX-076,John Thomas,18,Female,A+,Infections,0,24.7,96,123,68,87,36.6,250
+PX-077,Adrian Buckley,41,Male,B-,Diabetes,62,32.6,81,103,89,98,38.1,245
+PX-078,April Santiago,50,Female,A+,Cancer,95,37.7,87,115,78,99,36.9,221
+PX-079,Diane Schultz,46,Female,AB+,Diabetes,131,43.2,130,151,93,93,37.1,205
+PX-080,Timothy Myers,67,Male,A+,Cancer,112,25.0,91,122,83,93,37.4,240
+PX-081,Nicole Hughes,65,Female,AB-,Alzheimer’s,113,22.4,122,151,95,92,37.9,250
+PX-082,Chad Moreno,15,Male,O+,Asthma,74,0.0,79,114,74,98,36.6,308
+PX-083,Sean Jennings,21,Male,AB-,Flu,83,29.3,98,138,80,96,37.4,318
+PX-084,Diane Branch,58,Male,AB-,Cancer,101,24.6,82,119,77,93,38.2,298
+PX-085,Cindy Orozco,70,Female,AB-,Diabetes,137,48.8,97,125,62,100,38.2,265
+PX-086,Patricia Medina,89,Male,B+,Alzheimer’s,110,32.4,102,129,57,85,36.5,564
+PX-087,Kayla Padilla,40,Female,A+,Infections,106,36.6,98,179,117,95,39.0,277
+PX-088,Juan Klein,52,Female,B+,Heart Disease,100,38.5,91,90,69,85,35.9,197
+PX-089,William Hill,55,Female,B+,Obesity,136,37.1,100,91,50,87,37.2,214
+PX-090,Carl Best,39,Male,A+,Flu,107,26.5,63,116,73,99,36.8,248
+PX-091,Tina Griffin,21,Male,A+,Asthma,80,19.1,102,120,95,99,37.2,255
+PX-092,Mr. Tyler Taylor Phd,76,Female,O+,Alzheimer’s,123,32.0,99,145,125,100,37.1,207
+PX-093,Taylor Howell Dds,76,Male,AB+,Cancer,81,46.7,106,97,86,89,37.8,223
+PX-094,Michael Martin,87,Female,A+,Alzheimer’s,134,23.8,129,171,105,97,36.8,288
+PX-095,Heather Miller,56,Female,AB-,Cancer,142,24.7,102,101,59,88,36.9,160
+PX-096,Catherine Gardner,54,Male,A+,Cancer,144,33.9,106,111,98,94,37.9,226
+PX-097,Anne Thompson,71,Male,O+,Heart Disease,92,31.6,92,148,85,86,36.4,394
+PX-098,Todd Cooper,70,Male,B+,Alzheimer’s,71,20.4,95,131,93,89,37.9,233
+PX-099,Phillip Lyons,28,Male,A-,Asthma,93,28.7,80,118,77,96,37.0,315
+PX-100,Mark Ford,27,Male,B-,Flu,122,49.7,81,127,67,95,38.5,246
+PX-101,Marcus Zamora,62,Female,O+,Cancer,163,39.0,72,114,71,99,36.7,244
+PX-102,Katie Henry,78,Male,O+,Cancer,151,26.1,106,143,100,94,37.9,270
+PX-103,William Morton,56,Female,AB+,Diabetes,125,22.5,79,174,110,96,38.6,195
+PX-104,Katrina Martin,39,Female,A-,Obesity,81,26.6,107,135,73,96,37.3,240
+PX-105,Hunter Mckay,20,Male,O+,Asthma,85,39.6,109,126,58,87,36.8,196
+PX-106,Dwayne Davis,55,Female,B+,Obesity,126,28.7,77,114,70,96,36.9,211
+PX-107,Sarah Caldwell,73,Male,O+,Cancer,96,22.4,113,151,102,95,37.8,234
+PX-108,David Higgins,83,Male,O+,Alzheimer’s,144,29.5,87,175,115,92,37.0,236
+PX-109,Bradley Combs,45,Male,B+,Infections,83,34.3,88,192,111,92,36.9,244
+PX-110,Christina Schmitt,57,Female,O-,Obesity,95,37.4,135,172,106,93,36.8,254
+PX-111,Colton Strong,70,Male,B+,Diabetes,171,33.3,128,149,95,98,37.3,325
+PX-112,Mark Price,34,Female,A-,Infections,155,34.0,84,184,100,92,36.9,126
+PX-113,Suzanne Schneider,38,Male,A+,Asthma,89,31.2,119,179,99,93,35.9,313
+PX-114,Michael Hurley,47,Female,O+,Obesity,76,34.0,108,145,61,98,38.2,211
+PX-115,Lindsey Lambert,25,Male,O+,Asthma,160,30.5,82,129,86,93,37.5,262
+PX-116,Rebecca Parsons,49,Male,O-,Diabetes,146,31.2,93,147,114,92,37.3,215
+PX-117,Judy Johnson,74,Male,A+,Cancer,124,34.0,66,115,78,97,36.9,214
+PX-118,Tonya Campbell,6,Female,A+,Flu,78,33.7,72,114,72,99,36.8,193
+PX-119,James Ross,58,Male,O+,Diabetes,97,28.2,83,120,105,96,38.4,204
+PX-120,Sara Cook,65,Female,B+,Cancer,99,23.2,100,127,95,95,37.9,243
+PX-121,Anne Howell,70,Male,O+,Diabetes,162,53.2,109,164,106,97,37.5,303
+PX-122,Renee Bailey,24,Male,A+,Flu,111,34.2,78,114,76,98,36.9,271
+PX-123,Jeffrey Turner,76,Male,B+,Cancer,107,33.6,106,193,114,95,37.0,268
+PX-124,Dr. Lauren Clark Dds,44,Female,O+,Diabetes,132,26.8,63,184,128,91,36.8,267
+PX-125,Terry Thomas,66,Female,AB-,Diabetes,113,33.3,112,174,100,96,37.5,199
+PX-126,Jason Baker,53,Male,AB-,Heart Disease,88,55.0,91,90,64,94,37.8,210
+PX-127,Jessica Gutierrez,74,Male,A+,Heart Disease,120,42.9,95,140,74,98,37.9,204
+PX-128,Courtney Hodges,16,Female,AB+,Infections,118,33.3,109,131,85,86,37.2,277
+PX-129,Anthony Reyes,40,Male,A+,Asthma,117,34.5,78,118,76,98,36.9,196
+PX-130,Leah Cross Dds,29,Male,AB+,Asthma,105,27.9,75,116,77,97,37.0,269
+PX-131,Paul Martinez,42,Male,AB-,Obesity,173,29.7,95,90,76,98,37.7,201
+PX-132,Denise Rodriguez,51,Male,B-,Diabetes,122,33.3,86,186,126,99,37.8,271
+PX-133,Ashley Erickson,79,Male,A+,Alzheimer’s,170,34.5,102,129,91,89,36.5,295
+PX-134,Sean Cardenas,43,Female,O+,Flu,84,38.3,96,129,86,95,38.0,235
+PX-135,Alan Alvarez,23,Male,A+,Flu,96,21.1,137,155,108,93,35.9,306
+PX-136,Jessica Phillips,42,Female,B-,Infections,125,33.8,100,146,98,93,37.3,269
+PX-137,Timothy Coleman,7,Male,O+,Infections,100,30.8,105,133,67,92,36.9,178
+PX-138,Christina Woods,50,Male,O+,Diabetes,93,28.7,80,189,120,94,37.3,208
+PX-139,Melissa Scott,20,Female,B+,Flu,129,31.2,90,104,78,97,37.9,201
+PX-140,Gary Hopkins,54,Male,O+,Heart Disease,105,36.9,80,153,79,95,37.9,263
+PX-141,April Valencia,16,Female,O+,Infections,128,21.1,88,156,114,98,38.1,295
+PX-142,Rita Archer,55,Female,O-,Heart Disease,106,39.5,104,127,72,94,37.5,303
+PX-143,Kim Pena,42,Female,A-,Flu,108,32.5,86,110,72,96,36.6,209
+PX-144,Jason Foley,46,Male,O+,Obesity,108,32.4,87,181,125,100,38.5,223
+PX-145,Shaun Guzman,34,Male,O+,Asthma,154,32.8,88,183,127,90,36.8,197
+PX-146,Matthew White,34,Female,B+,Obesity,102,0.0,105,112,84,91,37.4,245
+PX-147,Alexis Wilson,29,Female,O+,Flu,57,32.8,128,165,92,95,37.1,242
+PX-148,Jacqueline Marshall,62,Male,O+,Heart Disease,106,30.5,123,166,96,93,37.7,240
+PX-149,Robert Higgins,45,Male,A+,Flu,147,33.7,108,140,81,89,36.5,226
+PX-150,Sierra Morton,26,Male,AB-,Infections,90,27.3,60,111,71,97,36.7,180
+PX-151,Natalie Stanton,51,Female,O+,Heart Disease,136,37.4,88,162,104,90,38.0,228
+PX-152,Jessica Acevedo,66,Female,A+,Heart Disease,114,21.9,105,147,103,89,37.3,149
+PX-153,Jennifer Mcmillan,31,Female,AB-,Obesity,156,34.3,90,145,68,90,36.7,227
+PX-154,Christopher Mcclain,61,Male,B-,Alzheimer’s,153,40.6,100,173,104,95,36.8,278
+PX-155,Kevin Hicks,63,Male,A-,Diabetes,188,47.9,108,127,53,96,37.3,220
+PX-156,Melinda Richards,37,Male,A+,Asthma,152,50.0,138,163,101,92,37.1,197
+PX-157,Robyn Miranda,30,Female,AB-,Infections,99,24.6,103,133,83,96,38.0,253
+PX-158,Scott Castillo,40,Male,O+,Asthma,109,25.2,100,90,111,100,38.1,192
+PX-159,John Garcia,76,Female,A+,Heart Disease,88,29.0,67,177,116,97,37.4,220
+PX-160,Michael Taylor,68,Female,A-,Cancer,163,40.9,70,119,71,98,36.6,221
+PX-161,Jeffrey Wood,63,Female,B-,Alzheimer’s,151,29.7,70,180,105,90,36.8,240
+PX-162,Michael Smith,77,Female,A+,Alzheimer’s,102,37.2,96,148,122,98,37.5,342
+PX-163,William Griffith,38,Male,O+,Asthma,114,44.2,85,118,71,99,36.6,157
+PX-164,Christina Lawrence,23,Male,O+,Asthma,100,29.7,87,167,51,94,37.5,175
+PX-165,Jessica Holmes,59,Male,A+,Cancer,131,31.6,139,160,94,97,37.5,175
+PX-166,Tracey Greene,56,Male,A+,Obesity,104,29.9,116,166,103,93,36.6,286
+PX-167,Amanda Lopez,55,Male,B+,Cancer,148,32.5,82,118,71,97,36.6,229
+PX-168,Laura Peters,66,Male,A+,Alzheimer’s,120,29.6,89,148,100,99,38.1,268
+PX-169,Lauren Anderson,15,Female,O+,Infections,110,31.9,103,132,78,96,38.0,254
+PX-170,William Campos,16,Male,A+,Asthma,111,28.4,89,113,74,96,36.8,203
+PX-171,Jessica Gonzales,70,Female,B+,Alzheimer’s,102,30.8,71,182,123,94,37.3,256
+PX-172,Bruce Gonzales,51,Female,O+,Diabetes,134,35.4,95,128,115,97,37.3,229
+PX-173,Robert Walsh,34,Female,A-,Flu,87,28.9,83,170,98,94,37.0,284
+PX-174,Lisa Lewis,32,Female,B-,Obesity,79,43.5,108,172,107,100,37.9,224
+PX-175,William Ruiz,49,Female,A+,Infections,75,29.7,69,117,72,98,36.5,206
+PX-176,Steven Baldwin,77,Female,A+,Alzheimer’s,179,32.7,104,169,102,95,37.1,167
+PX-177,Megan Colon,29,Female,O+,Asthma,85,31.2,85,153,100,96,37.8,230
+PX-178,Kimberly Brooks,63,Male,A-,Alzheimer’s,129,67.1,81,105,91,96,38.5,335
+PX-179,Edward Smith Jr.,11,Male,O-,Asthma,143,45.0,81,161,116,94,36.7,177
+PX-180,Allison Cordova,63,Female,A+,Alzheimer’s,130,39.1,107,170,90,99,36.6,276
+PX-181,Linda Thomas,54,Female,B+,Diabetes,87,23.2,94,186,110,98,37.2,353
+PX-182,Parker Moore,85,Male,AB-,Alzheimer’s,119,34.9,72,197,118,98,37.3,225
+PX-183,Tanya Soto,32,Male,B-,Flu,0,27.7,95,143,85,93,38.1,330
+PX-184,Michael Jordan,39,Female,AB-,Flu,73,26.8,97,138,79,94,38.3,230
+PX-185,Christina Martin,25,Male,A+,Flu,141,27.6,70,110,74,96,36.6,243
+PX-186,Tracy Burke,20,Female,O+,Asthma,194,35.9,95,169,127,92,37.3,290
+PX-187,David Spence,39,Female,A+,Obesity,181,30.1,89,134,67,97,38.2,253
+PX-188,Joseph Foster,17,Male,O+,Infections,128,32.0,106,90,101,95,37.3,266
+PX-189,Nicholas Hall,49,Female,A+,Flu,109,27.9,122,161,95,99,37.0,233
+PX-190,Christina Macias,33,Male,A+,Asthma,139,31.6,121,155,91,94,36.5,172
+PX-191,Scott Jones,11,Male,A+,Asthma,111,22.6,90,127,71,100,37.7,305
+PX-192,James Anderson,40,Female,A-,Flu,123,33.1,99,136,71,91,36.4,216
+PX-193,Shaun Long,38,Female,AB-,Obesity,159,30.4,130,165,107,97,36.0,188
+PX-194,Kristina Mora,63,Male,B-,Heart Disease,135,52.3,75,114,71,96,36.6,282
+PX-195,Joshua Richmond,65,Female,A+,Heart Disease,85,24.4,75,114,71,98,36.5,185
+PX-196,Mark Lawrence,79,Female,B+,Heart Disease,158,39.4,97,106,61,94,38.0,326
+PX-197,John Ellis,27,Male,O+,Infections,105,24.3,91,147,91,91,37.1,231
+PX-198,Mrs. Tiffany Dennis,55,Female,O-,Cancer,107,22.9,67,116,78,96,37.0,254
+PX-199,Cynthia Huang,27,Female,AB+,Infections,109,34.8,100,132,81,85,37.6,267
+PX-200,Melissa Lawrence,66,Male,A+,Diabetes,148,30.9,86,92,90,95,37.5,248
